@@ -1,6 +1,5 @@
 ### Les ceintures
-* #### Ceinture blanche
-10 questions en moins d'une minute sur les tables de 2 et 10.
+* #### Ceinture blanche `10 questions en moins d'une minute sur les tables de 2 et 10.`
 
 #### Ceinture jaune
 10 questions en moins d'une minute sur les tables de 2, 5 et 10.
