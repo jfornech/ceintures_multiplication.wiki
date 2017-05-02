@@ -1,6 +1,6 @@
 ### Les ceintures
 
-#### Ceinture blanche
+![](https://github.com/jfornech/ceintures_multiplication/blob/master/ceinture-blanche.png)#### Ceinture blanche
 10 questions en moins d'une minute sur les tables de 2 et 10.
 
 #### Ceinture jaune
